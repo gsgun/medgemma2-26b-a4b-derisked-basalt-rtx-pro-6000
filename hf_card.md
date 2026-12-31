@@ -15,12 +15,12 @@ tags:
 
 # MedGemma-2 26B A4B Derisked — Basalt NVFP4 (drafter)
 
-![MedGemma-2 26B A4B Derisked — Basalt NVFP4 on RTX PRO 6000 Blackwell](https://github.com/gsgun/LLMRecipes/raw/main/medgemma2-26b-a4b-derisked-basalt-rtx-pro-6000/banner.webp)
+![MedGemma-2 26B A4B Derisked — Basalt NVFP4 on RTX PRO 6000 Blackwell](https://raw.githubusercontent.com/gsgun/medgemma2-26b-a4b-derisked-basalt-rtx-pro-6000/main/banner.webp)
 
 Basalt v0.11.0 NVFP4 pack of `google/medgemma-2-26B-A4B-it`, quantized **once**
 from pristine BF16 with **no abliteration edit**. Drafter (gemma-4-26B-A4B-it-
 assistant) embedded. Serving recipe:
-https://github.com/gsgun/LLMRecipes/tree/main/medgemma2-26b-a4b-derisked-basalt-rtx-pro-6000
+https://github.com/gsgun/medgemma2-26b-a4b-derisked-basalt-rtx-pro-6000
 
 ## Files
 
